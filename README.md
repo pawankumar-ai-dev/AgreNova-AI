@@ -1,49 +1,82 @@
 # 🌾 AgreNova AI
+
 ### The Multimodal AI Layer for Indian Agriculture
 
-[![Live Website](https://shields.io)](https://agrenovaai.in)
-![TypeScript](https://shields.io)
-![Google Gemini](https://shields.io)
+[![Website](https://img.shields.io/badge/Website-agrenovaai.in-2E7D32?style=for-the-badge&logo=googlechrome&logoColor=white)](https://agrenovaai.in)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Powered%20by-Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 **Making agricultural intelligence accessible through voice, vision, and localized AI.**
 
-AgreNova AI is a multilingual, voice-first and vision-enabled AI platform designed for Indian agriculture, combining conversational interfaces and computer vision to bridge the gap between advanced technology and farmers. 🌐 **Website:** https://agrenovaai.in
+AgreNova AI is a multimodal AI platform designed for Indian agriculture. It brings together conversational AI, voice interaction, and image-based crop analysis to make agricultural intelligence more accessible to farmers.
+
+🌐 **Website:** [agrenovaai.in](https://agrenovaai.in)
 
 ---
 
 ## 🚀 Key Features & Capabilities
 
-- **🎙️ Voice-First Multilingual AI:** Natural voice input in 10+ regional languages.
-- **👁️ Crop Diagnostics:** AI-assisted identification of plant diseases and pest damage via image uploads.
-- **🌦️ Agricultural Intelligence:** Weather updates and actionable farming insights.
-- **⚡ Edge AI Research:** ARM-based edge computing modules (`edge_arm/`) for low-connectivity environments.
+- **🎙️ Voice-First AI:** Conversational voice interaction designed to make agricultural assistance more accessible.
+- **👁️ Crop Diagnostics:** AI-assisted crop disease and pest identification through image uploads.
+- **🌦️ Agricultural Intelligence:** Weather-related information and AI-assisted farming insights.
+- **🌐 Multilingual Interaction:** Designed to support accessible agricultural assistance across language barriers.
+- **⚡ Edge AI Research:** Experimental ARM-based edge computing modules (`edge_arm/`) under development for exploring low-connectivity agricultural use cases.
 
 ---
 
-## 🛠️ Quick Start
+## 🛠️ Technology Stack
+
+- **Frontend:** TypeScript
+- **AI Engine:** Google Gemini Multimodal API
+- **Deployment:** Google Cloud Run
+
+---
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- Google Gemini API key
+
+### Installation
 
 ```bash
-# 1. Clone the Repository
-git clone https://github.com
+# 1. Clone the repository
+git clone https://github.com/pawankumar-ai-dev/AgreNova-AI.git
+
+# 2. Navigate to the project directory
 cd AgreNova-AI
 
-# 2. Install Dependencies
+# 3. Install dependencies
 npm install
 
-# 3. Configure Environment Variables
-cp .env.example .env
-# Set GEMINI_API_KEY=your_gemini_api_key in .env
+# 4. Configure your environment variables
+# Add your Gemini API key using the variable name expected by the application.
 
-# 4. Run the Development Server
+# 5. Start the development server
 npm run dev
 ```
+
+**Note:** These commands assume the repository uses npm and includes a `dev` script in `package.json`.
+
+---
+
+## 🗺️ Development Direction
+
+- Improving the reliability of AI-assisted agricultural guidance.
+- Enhancing multilingual and voice-based interactions.
+- Exploring edge AI capabilities for low-connectivity environments.
+- Validating agricultural use cases through farmer feedback.
 
 ---
 
 <div align="center">
 
 ### 🌾 AgreNova AI
-[Website](https://agrenovaai.in) · [GitHub Repository](https://github.com)  
+
+[Website](https://agrenovaai.in) · [GitHub Repository](https://github.com/pawankumar-ai-dev/AgreNova-AI)
+
 *Built with ❤️ for Indian Agriculture.*
 
-</div>
+</div> 
