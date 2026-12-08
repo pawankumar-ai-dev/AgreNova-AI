@@ -1,4 +1,4 @@
-# 🌾 AgreNova AI
+# <img width="38" height="38" alt="AgreNova AI Logo" src="https://github.com/user-attachments/assets/e81ae980-a0fb-4364-8e69-ebf15eec8a5b" /> AgreNova AI
 
 ### The Multimodal AI Layer for Indian Agriculture
 
@@ -73,7 +73,7 @@ npm run dev
 
 <div align="center">
 
-### 🌾 AgreNova AI
+### <img width="24" height="24" alt="AgreNova AI Logo" src="https://github.com/user-attachments/assets/e81ae980-a0fb-4364-8e69-ebf15eec8a5b" /> AgreNova AI
 
 [Website](https://agrenovaai.in) · [GitHub Repository](https://github.com/pawankumar-ai-dev/AgreNova-AI)
 
